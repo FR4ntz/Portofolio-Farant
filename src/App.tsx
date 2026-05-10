@@ -44,7 +44,7 @@ interface Experience {
 // --- Data ---
 const assetBaseUrl = import.meta.env.BASE_URL;
 const profileImage = `${assetBaseUrl}img/Foto Profil.jpeg`; // Placeholder: Replace with your actual photo
-const featuredVideo = `${assetBaseUrl}img/video-1.mp4`; // Replace with your MAKRAB 2025 Video URL
+const featuredVideo = `${assetBaseUrl}img/video-makrab2025.webm`; // Replace with your MAKRAB 2025 Video URL
 
 const PROJECTS: Project[] = [
   {
@@ -431,7 +431,7 @@ function ExperienceSection() {
               playsInline
               poster="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80"
             >
-              <source src={featuredVideo} type="video/mp4" />
+              <source src={featuredVideo} type="video/webm" />
               Your browser does not support the video tag.
             </video>
 
