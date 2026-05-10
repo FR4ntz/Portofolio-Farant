@@ -44,7 +44,7 @@ interface Experience {
 // --- Data ---
 const assetBaseUrl = import.meta.env.BASE_URL;
 const profileImage = `${assetBaseUrl}img/Foto Profil.jpeg`; // Placeholder: Replace with your actual photo
-const featuredVideo = new URL('img/video-1.mp4', import.meta.env.BASE_URL).toString(); // Replace with your MAKRAB 2025 Video URL
+const featuredVideo = `${assetBaseUrl}img/video-1.mp4`; // Replace with your MAKRAB 2025 Video URL
 
 const PROJECTS: Project[] = [
   {
