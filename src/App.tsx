@@ -42,8 +42,9 @@ interface Experience {
 }
 
 // --- Data ---
-const profileImage = "img/Foto Profil.jpeg"; // Placeholder: Replace with your actual photo
-const featuredVideo = "img/Video 1.mp4"; // Replace with your MAKRAB 2025 Video URL
+const assetBaseUrl = import.meta.env.BASE_URL;
+const profileImage = `${assetBaseUrl}img/Foto Profil.jpeg`; // Placeholder: Replace with your actual photo
+const featuredVideo = `${assetBaseUrl}img/Video 1.mp4`; // Replace with your MAKRAB 2025 Video URL
 
 const PROJECTS: Project[] = [
   {
@@ -51,7 +52,7 @@ const PROJECTS: Project[] = [
     title: 'GIDHUB 2025 Crew T-Shirt',
     category: 'Graphic Design',
     description: 'Developed the official streetwear concept for GIDHUB 2025, featuring "Unlocking the Future with Technology" typography and character illustrations that represent the synergy between humanity and digital progress.',
-    image: 'img/Foto Baju Gidhub.jpeg',
+    image: `${assetBaseUrl}img/Foto Baju Gidhub.jpeg`,
     tags: ['Merchandise', 'Illustrator', 'Event Identity']
   },
   {
@@ -59,7 +60,7 @@ const PROJECTS: Project[] = [
     title: 'MAKRAB 2025 Instagram Feeds',
     category: 'Social Media Design',
     description: 'Designed a cohesive "Growing Beyond the Beta" visual grid for the Information Systems (SIF) gathering. Utilized glassmorphism and deep blue aesthetics to create a professional yet welcoming community atmosphere.',
-    image: 'img/FEEDS.png',
+    image: `${assetBaseUrl}img/FEEDS.png`,
     tags: ['Social Media', 'Glassmorphism', 'Branding']
   },
   {
@@ -67,7 +68,7 @@ const PROJECTS: Project[] = [
     title: 'Live Event Documentation',
     category: 'Photography & Video',
     description: 'Professional live video recording and sacred documentation for Church services and community events. Focused on cinematic composition and high-emotional value storytelling.',
-    image: 'img/dokumentasi.jpeg',
+    image: `${assetBaseUrl}img/dokumentasi.jpeg`,
     tags: ['Live Video', 'Cinematography', 'Photography']
   }
 ];
